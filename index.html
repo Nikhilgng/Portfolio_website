@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Gour – EDI Developer | Portfolio</title>
+  <meta name="description" content="Portfolio of Nikhil Gour – EDI Developer specializing in Sterling B2B Integrator, ANSI X12, EDIFACT, and AWS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ========== CURSOR GLOW ========== -->
+  <div id="cursor-glow"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-logo">&lt;NG /&gt;</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#experience-flow">EDI Flow</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Scan Line Overlay -->
+    <div class="hero-scanline"></div>
+
+    <!-- Glowing Orbs -->
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <!-- Animated Grid Background -->
+    <div class="hero-grid"></div>
+
+    <!-- Floating Tech Tags -->
+    <div class="floating-tags">
+      <span class="float-tag ft-1">ANSI X12</span>
+      <span class="float-tag ft-2">EDIFACT</span>
+      <span class="float-tag ft-3">AS2</span>
+      <span class="float-tag ft-4">SFTP</span>
+      <span class="float-tag ft-5">Sterling B2B</span>
+      <span class="float-tag ft-6">850</span>
+      <span class="float-tag ft-7">210</span>
+      <span class="float-tag ft-8">INVOIC</span>
+      <span class="float-tag ft-9">Lightwell</span>
+      <span class="float-tag ft-10">AWS</span>
+      <span class="float-tag ft-11">ITXA</span>
+      <span class="float-tag ft-12">DESADV</span>
+    </div>
+
+    <!-- Floating EDI Code Snippet -->
+    <div class="hero-code-snippet glass-card">
+      <div class="code-header">
+        <span class="code-dot red"></span>
+        <span class="code-dot yellow"></span>
+        <span class="code-dot green"></span>
+        <span class="code-filename">edi_transaction.x12</span>
+      </div>
+      <pre class="code-body"><code><span class="code-seg">ISA*00*</span>          <span class="code-val">*00*</span>
+<span class="code-seg">GS*PO*</span><span class="code-val">SENDER*RECEIVER</span>
+<span class="code-seg">ST*850*</span><span class="code-val">0001</span>
+<span class="code-seg">BEG*00*NE*</span><span class="code-val">PO-12345</span>
+<span class="code-seg">N1*ST*</span><span class="code-val">Ship To Partner</span>
+<span class="code-seg">PO1*1*</span><span class="code-val">25*EA*19.95</span>
+<span class="code-seg">SE*6*</span><span class="code-val">0001</span></code></pre>
+    </div>
+
+    <!-- Main Hero Content -->
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Available for opportunities</span>
+        </div>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">
+          <span class="name-line">Nikhil</span>
+          <span class="name-line name-accent">Gour</span>
+        </h1>
+        <div class="hero-typewriter">
+          <span class="typewriter-prefix">I'm a </span>
+          <span class="typewriter-text" id="typewriter"></span>
+          <span class="typewriter-cursor">|</span>
+        </div>
+        <p class="hero-subtext">"Transforming EDI workflows into scalable solutions."</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary btn-animated">
+            <span>View Projects</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V8H8"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary btn-animated">
+            <span>Download Resume</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          </a>
+        </div>
+        <!-- Mini stats row -->
+        <div class="hero-mini-stats">
+          <div class="mini-stat">
+            <strong>4+</strong><span>Years Exp.</span>
+          </div>
+          <div class="mini-stat-divider"></div>
+          <div class="mini-stat">
+            <strong>10+</strong><span>EDI Txns</span>
+          </div>
+          <div class="mini-stat-divider"></div>
+          <div class="mini-stat">
+            <strong>4+</strong><span>Projects</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-image-wrapper">
+          <!-- Rotating rings around image -->
+          <div class="image-ring ring-1"></div>
+          <div class="image-ring ring-2"></div>
+          <div class="image-ring ring-3"></div>
+          <!-- Orbiting dots -->
+          <div class="orbit-dot od-1"></div>
+          <div class="orbit-dot od-2"></div>
+          <div class="orbit-dot od-3"></div>
+          <!-- Logistic image -->
+          <div class="hero-image-container" id="hero-image-tilt">
+            <img src="logistic.jpg" alt="Logistics & EDI Integration" class="hero-image" />
+            <div class="image-overlay"></div>
+            <div class="image-glow"></div>
+          </div>
+          <!-- Floating info chips -->
+          <div class="image-chip chip-1 glass-card">
+            <span class="chip-icon">⚡</span>
+            <span>EDI Expert</span>
+          </div>
+          <div class="image-chip chip-2 glass-card">
+            <span class="chip-icon">☁️</span>
+            <span>AWS Certified</span>
+          </div>
+          <div class="image-chip chip-3 glass-card">
+            <span class="chip-icon">🔗</span>
+            <span>B2B Integration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about">
+    <div class="section-container">
+      <h2 class="section-title" data-aos>
+        <span class="section-number">01.</span> About Me
+      </h2>
+      <div class="about-grid">
+        <div class="about-card glass-card" data-aos>
+          <div class="about-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-initials">NG</div>
+          </div>
+          <p class="about-text">
+            <strong>4+ years of experience</strong> in EDI Development, specializing in
+            <span class="highlight">Sterling B2B Integrator</span> and
+            <span class="highlight">ANSI X12 / EDIFACT</span> implementations. Passionate about
+            building scalable B2B integration solutions, automating EDI workflows, and optimizing
+            trading partner communications across industries.
+          </p>
+        </div>
+        <div class="about-stats" data-aos>
+          <div class="stat-card glass-card">
+            <div class="stat-number" data-count="4">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-number" data-count="10">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">EDI Transactions</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-number" data-count="4">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Major Projects</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills">
+    <div class="section-container">
+      <h2 class="section-title" data-aos>
+        <span class="section-number">02.</span> Skills & Expertise
+      </h2>
+      <div class="skills-grid" data-aos>
+        <div class="skill-card" data-tilt>
+          <div class="skill-icon">⚙️</div>
+          <h3>Sterling B2B Integrator 6.1</h3>
+          <p>End-to-end EDI processing, BP configuration, and partner management.</p>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card" data-tilt>
+          <div class="skill-icon">🔧</div>
+          <h3>Lightwell Framework</h3>
+          <p>Streamlined EDI onboarding and document handling with Lightwell.</p>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card" data-tilt>
+          <div class="skill-icon">🔄</div>
+          <h3>ITXA</h3>
+          <p>Transformation and mapping of complex EDI documents.</p>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card" data-tilt>
+          <div class="skill-icon">📄</div>
+          <h3>ANSI X12</h3>
+          <p>850, 210, 204 – Purchase Orders, Invoices, Motor Carrier Load Tenders.</p>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card" data-tilt>
+          <div class="skill-icon">🌐</div>
+          <h3>EDIFACT</h3>
+          <p>INVOIC, DESADV, IFTMIN – International trade document standards.</p>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card" data-tilt>
+          <div class="skill-icon">🔗</div>
+          <h3>FTP / SFTP / AS2 / HTTP</h3>
+          <p>Secure document exchange via multiple communication protocols.</p>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card" data-tilt>
+          <div class="skill-icon">☁️</div>
+          <h3>AWS Cloud Practitioner</h3>
+          <p>Cloud infrastructure knowledge for scalable EDI solutions.</p>
+          <div class="skill-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects">
+    <div class="section-container">
+      <h2 class="section-title" data-aos>
+        <span class="section-number">03.</span> Projects
+      </h2>
+      <div class="timeline" data-aos>
+        <!-- Project 1 -->
+        <div class="timeline-item" data-project="dsv">
+          <div class="timeline-dot">
+            <span class="dot-pulse"></span>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="project-badge">Migration</div>
+            <h3>Migration of EDI Customers – DSV</h3>
+            <div class="project-meta">
+              <span>🧑‍💻 Role: EDI Developer</span>
+              <span>📅 Duration: 12 Months</span>
+            </div>
+            <p>Led migration of 100+ trading partners from legacy systems to Sterling B2B Integrator.</p>
+            <div class="project-tools">
+              <span>Sterling B2B</span>
+              <span>Lightwell</span>
+              <span>ANSI X12</span>
+              <span>SFTP</span>
+            </div>
+            <button class="btn-details" data-modal="dsv">View Details →</button>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="timeline-item" data-project="bnsf">
+          <div class="timeline-dot">
+            <span class="dot-pulse"></span>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="project-badge">Integration</div>
+            <h3>BNSF Project</h3>
+            <div class="project-meta">
+              <span>🧑‍💻 Role: EDI Developer</span>
+              <span>📅 Duration: 8 Months</span>
+            </div>
+            <p>Implemented EDI 210/204 transactions for railroad logistics with BNSF Railway.</p>
+            <div class="project-tools">
+              <span>Sterling B2B</span>
+              <span>ITXA</span>
+              <span>ANSI X12</span>
+              <span>AS2</span>
+            </div>
+            <button class="btn-details" data-modal="bnsf">View Details →</button>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="timeline-item" data-project="marriott">
+          <div class="timeline-dot">
+            <span class="dot-pulse"></span>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="project-badge">Automation</div>
+            <h3>Marriott Group (MoveIT)</h3>
+            <div class="project-meta">
+              <span>🧑‍💻 Role: EDI Developer</span>
+              <span>📅 Duration: 6 Months</span>
+            </div>
+            <p>Automated file transfers and EDI processing with MoveIT integration for Marriott Group.</p>
+            <div class="project-tools">
+              <span>MoveIT</span>
+              <span>Sterling B2B</span>
+              <span>EDIFACT</span>
+              <span>HTTPS</span>
+            </div>
+            <button class="btn-details" data-modal="marriott">View Details →</button>
+          </div>
+        </div>
+        <!-- Project 4 -->
+        <div class="timeline-item" data-project="schenker">
+          <div class="timeline-dot">
+            <span class="dot-pulse"></span>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="project-badge">Migration</div>
+            <h3>Schenker Migration</h3>
+            <div class="project-meta">
+              <span>🧑‍💻 Role: EDI Developer</span>
+              <span>📅 Duration: 10 Months</span>
+            </div>
+            <p>Migrated EDI infrastructure for DB Schenker with EDIFACT standards across multiple regions.</p>
+            <div class="project-tools">
+              <span>Sterling B2B</span>
+              <span>Lightwell</span>
+              <span>EDIFACT</span>
+              <span>FTP</span>
+            </div>
+            <button class="btn-details" data-modal="schenker">View Details →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECT MODALS ========== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal glass-card" id="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-body">
+        <!-- DSV Modal -->
+        <div class="modal-data" id="modal-dsv">
+          <h3>Migration of EDI Customers – DSV</h3>
+          <div class="modal-grid">
+            <div><strong>Role:</strong> EDI Developer</div>
+            <div><strong>Duration:</strong> 12 Months</div>
+            <div><strong>Tools:</strong> Sterling B2B Integrator 6.1, Lightwell Framework, ANSI X12, SFTP/FTP</div>
+          </div>
+          <h4>Responsibilities:</h4>
+          <ul>
+            <li>Migrated 100+ trading partners from legacy EDI systems to Sterling B2B Integrator.</li>
+            <li>Configured business processes, maps, and partner profiles using Lightwell Framework.</li>
+            <li>Handled ANSI X12 transactions (850, 810, 856) for supply chain operations.</li>
+            <li>Coordinated with trading partners for connectivity testing via SFTP and FTP.</li>
+            <li>Performed end-to-end testing and resolved production issues during go-live.</li>
+          </ul>
+        </div>
+        <!-- BNSF Modal -->
+        <div class="modal-data" id="modal-bnsf">
+          <h3>BNSF Project</h3>
+          <div class="modal-grid">
+            <div><strong>Role:</strong> EDI Developer</div>
+            <div><strong>Duration:</strong> 8 Months</div>
+            <div><strong>Tools:</strong> Sterling B2B Integrator, ITXA, ANSI X12 (210, 204), AS2</div>
+          </div>
+          <h4>Responsibilities:</h4>
+          <ul>
+            <li>Implemented EDI 210 (Freight Invoice) and 204 (Motor Carrier Load Tender) for BNSF Railway.</li>
+            <li>Developed transformation maps using ITXA for complex data mapping requirements.</li>
+            <li>Set up AS2 communication channels for secure document exchange.</li>
+            <li>Collaborated with cross-functional teams for requirements gathering and solution design.</li>
+            <li>Monitored daily EDI operations and resolved translation errors.</li>
+          </ul>
+        </div>
+        <!-- Marriott Modal -->
+        <div class="modal-data" id="modal-marriott">
+          <h3>Marriott Group (MoveIT)</h3>
+          <div class="modal-grid">
+            <div><strong>Role:</strong> EDI Developer</div>
+            <div><strong>Duration:</strong> 6 Months</div>
+            <div><strong>Tools:</strong> MoveIT, Sterling B2B Integrator, EDIFACT, HTTPS</div>
+          </div>
+          <h4>Responsibilities:</h4>
+          <ul>
+            <li>Automated file transfer workflows using MoveIT integration with Sterling B2B.</li>
+            <li>Processed EDIFACT documents (INVOIC, DESADV) for hospitality supply chain.</li>
+            <li>Configured HTTPS-based secure connections for partner communications.</li>
+            <li>Developed monitoring dashboards for tracking file transfer status.</li>
+            <li>Provided L2/L3 support for production EDI issues.</li>
+          </ul>
+        </div>
+        <!-- Schenker Modal -->
+        <div class="modal-data" id="modal-schenker">
+          <h3>Schenker Migration</h3>
+          <div class="modal-grid">
+            <div><strong>Role:</strong> EDI Developer</div>
+            <div><strong>Duration:</strong> 10 Months</div>
+            <div><strong>Tools:</strong> Sterling B2B Integrator, Lightwell Framework, EDIFACT (IFTMIN, INVOIC), FTP</div>
+          </div>
+          <h4>Responsibilities:</h4>
+          <ul>
+            <li>Led EDI infrastructure migration for DB Schenker across European regions.</li>
+            <li>Handled EDIFACT transactions (IFTMIN, INVOIC, DESADV) for logistics operations.</li>
+            <li>Configured Lightwell Framework for automated partner onboarding.</li>
+            <li>Set up FTP channels and automated scheduling for batch processing.</li>
+            <li>Documented migration runbooks and trained junior team members.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== CERTIFICATIONS & EDUCATION ========== -->
+  <section id="certifications">
+    <div class="section-container">
+      <h2 class="section-title" data-aos>
+        <span class="section-number">04.</span> Certifications & Education
+      </h2>
+      <div class="cert-grid" data-aos>
+        <div class="cert-card glass-card">
+          <div class="cert-badge">
+            <div class="badge-ring rotating">
+              <svg viewBox="0 0 200 200" class="badge-svg">
+                <defs>
+                  <linearGradient id="badge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#38bdf8"/>
+                    <stop offset="100%" style="stop-color:#22d3ee"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="100" cy="100" r="90" fill="none" stroke="url(#badge-grad)" stroke-width="3" stroke-dasharray="8 4"/>
+              </svg>
+            </div>
+            <div class="badge-icon">☁️</div>
+          </div>
+          <h3>AWS Certified Cloud Practitioner</h3>
+          <p>Amazon Web Services</p>
+          <div class="cert-verified">✅ Verified</div>
+        </div>
+        <div class="cert-card glass-card">
+          <div class="cert-badge">
+            <div class="badge-ring rotating-reverse">
+              <svg viewBox="0 0 200 200" class="badge-svg">
+                <defs>
+                  <linearGradient id="badge-grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#a78bfa"/>
+                    <stop offset="100%" style="stop-color:#38bdf8"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="100" cy="100" r="90" fill="none" stroke="url(#badge-grad2)" stroke-width="3" stroke-dasharray="8 4"/>
+              </svg>
+            </div>
+            <div class="badge-icon">🎓</div>
+          </div>
+          <h3>BITS Pilani</h3>
+          <p>Design & Computing (2022–2026)</p>
+          <div class="cert-verified">📚 In Progress</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE FLOW ========== -->
+  <section id="experience-flow">
+    <div class="section-container">
+      <h2 class="section-title" data-aos>
+        <span class="section-number">05.</span> EDI Communication Flow
+      </h2>
+      <div class="flow-diagram" data-aos>
+        <div class="flow-node" id="flow-tp">
+          <div class="flow-icon">🏢</div>
+          <span>Trading Partner</span>
+        </div>
+        <div class="flow-line" id="flow-line-1">
+          <div class="flow-particle fp1"></div>
+          <div class="flow-particle fp2"></div>
+          <div class="flow-particle fp3"></div>
+        </div>
+        <div class="flow-node" id="flow-map">
+          <div class="flow-icon">🗺️</div>
+          <span>EDI Map</span>
+        </div>
+        <div class="flow-line" id="flow-line-2">
+          <div class="flow-particle fp1"></div>
+          <div class="flow-particle fp2"></div>
+          <div class="flow-particle fp3"></div>
+        </div>
+        <div class="flow-node" id="flow-protocol">
+          <div class="flow-icon">🔒</div>
+          <span>Protocol (AS2/SFTP)</span>
+        </div>
+        <div class="flow-line" id="flow-line-3">
+          <div class="flow-particle fp1"></div>
+          <div class="flow-particle fp2"></div>
+          <div class="flow-particle fp3"></div>
+        </div>
+        <div class="flow-node" id="flow-client">
+          <div class="flow-icon">💼</div>
+          <span>Client System</span>
+        </div>
+      </div>
+      <div class="flow-description glass-card" data-aos>
+        <p>This diagram represents the <span class="highlight">B2B communication lifecycle</span> in EDI processing.
+        Documents flow from Trading Partners through EDI Maps for translation, secure protocols for transmission,
+        and finally reach the Client's internal systems — all orchestrated through <span class="highlight">Sterling B2B Integrator</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact">
+    <div class="section-container">
+      <h2 class="section-title" data-aos>
+        <span class="section-number">06.</span> Get In Touch
+      </h2>
+      <div class="contact-grid" data-aos>
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>I'm currently open to new opportunities in EDI Development, B2B Integration, and Cloud Solutions.</p>
+          <div class="contact-links">
+            <a href="mailto:nikhilgng14@gmail.com" class="contact-link glass-card">
+              <span class="contact-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <span>nikhilgng14@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919977279171" class="contact-link glass-card">
+              <span class="contact-icon">📱</span>
+              <div>
+                <strong>Phone</strong>
+                <span>+91 9977279171</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glass-card" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="form-name" placeholder=" " required />
+            <label for="form-name">Your Name</label>
+            <div class="form-line"></div>
+          </div>
+          <div class="form-group">
+            <input type="email" id="form-email" placeholder=" " required />
+            <label for="form-email">Your Email</label>
+            <div class="form-line"></div>
+          </div>
+          <div class="form-group">
+            <textarea id="form-message" rows="4" placeholder=" " required></textarea>
+            <label for="form-message">Your Message</label>
+            <div class="form-line"></div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-content">
+      <p>Designed & Built by <span class="highlight">Nikhil Gour</span></p>
+      <p class="footer-sub">© 2026 — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
